@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+altcha_solver/bin/altcha
+altcha_solver/bin/altcha_*
+!altcha_solver/bin/.gitkeep
